@@ -1,0 +1,74 @@
+/* Modelos propostos a partir das referências (M06, F01, F02, C02, C03). Valores na escala de 1080px. */
+@import url('base.css');
+:root{--ph:linear-gradient(160deg,#7b849c 0%,#3a4566 100%)}
+.font-h{--font-display:var(--font-display-h)}
+
+/* foto: --f vem de --foto-N. Sem arquivo, aparece o fundo neutro (--ph). */
+.ph{background:var(--f) center/cover no-repeat,var(--ph)}
+.abs{position:absolute}
+.fill{position:absolute;inset:0}
+.m-title{font-family:var(--font-display);font-weight:400;line-height:1.16;letter-spacing:-.01em;color:var(--sr-cream)}
+.m-head{position:absolute;z-index:3;top:0;left:0;right:0;display:flex;align-items:center;justify-content:space-between;padding:60px 80px 0}
+.m-head .l{font-size:26px;font-weight:600;letter-spacing:.06em;color:var(--sr-taupe)}
+.m-head .r{font-size:22px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:var(--sr-taupe);opacity:.8}
+.m-foot{position:absolute;z-index:3;left:0;right:0;bottom:52px}
+.on-light .m-head .l,.on-light .m-head .r{color:var(--sr-navy)}
+.on-light .m-head .r{opacity:.6}
+.on-photo .m-head .l,.on-photo .m-head .r,.m-head.on-photo .l,.m-head.on-photo .r{color:var(--sr-cream);opacity:.9}
+.sr-bg-cream .sr-dots.dots-light i{background:rgba(231,229,227,.3)}
+.sr-bg-cream .sr-dots.dots-light i.on{background:var(--sr-cream)}
+.fade-top{-webkit-mask-image:linear-gradient(180deg,transparent 0,#000 34%);mask-image:linear-gradient(180deg,transparent 0,#000 34%)}
+.bg-cream-s{background:var(--sr-cream);color:var(--sr-navy)}
+.m-dark-text{color:var(--sr-navy)}
+
+/* vidro sobre foto (card fosco azul) */
+.m-card{background:rgba(30,46,76,.74);-webkit-backdrop-filter:blur(26px);backdrop-filter:blur(26px);border:2px solid rgba(231,229,227,.16);box-shadow:var(--shadow-card)}
+
+/* M06 — tese em texto */
+.m06 .sr-main{justify-content:flex-start;padding:170px 90px 0;gap:72px}
+.m06 .who{display:flex;gap:30px;align-items:center}
+.m06 .who .nm{font-size:48px;font-weight:600;line-height:1.1;color:var(--sr-cream)}
+.m06 .who .hd{font-size:34px;font-weight:500;color:var(--sr-taupe);opacity:.75;margin-top:6px}
+.m06 .txt{font-size:62px;line-height:1.22;font-weight:500;letter-spacing:-.01em;color:var(--sr-cream)}
+.m06 .txt .n{color:var(--sr-taupe)}
+
+/* F01 — foto cheia + título */
+.f01 .veil{position:absolute;inset:0;z-index:1;background:linear-gradient(180deg,rgba(3,15,48,.38) 0%,rgba(3,15,48,.05) 24%,rgba(3,15,48,.45) 52%,rgba(3,15,48,.93) 100%)}
+.f01 .box{position:absolute;z-index:2;left:80px;right:80px;bottom:150px;display:flex;flex-direction:column;gap:34px}
+.f01 .m-title{font-size:92px}
+.f01 .sub{font-size:38px;font-weight:500;color:var(--sr-cream);opacity:.9;line-height:1.35}
+
+/* F02 — foto + frase curta. A foto fica colada embaixo, em tamanho natural, e se dissolve no fundo no topo: o texto nunca cobre o rosto. */
+.f02 .photo{position:absolute;left:0;right:0;bottom:0;background:var(--f) center bottom/cover no-repeat,var(--ph)}
+.f02 .txt{position:absolute;z-index:2;left:90px;right:140px;top:140px;font-size:54px;line-height:1.25;font-weight:700;letter-spacing:-.01em}
+.f02 .txt small{display:block;font-size:54px;font-weight:700;opacity:.92}
+.f02.light .txt{color:var(--sr-navy)}
+.f02.dark .txt{color:var(--sr-cream)}
+.f02.cover .box{position:absolute;z-index:2;left:80px;right:80px;top:130px;display:flex;flex-direction:column;align-items:center;gap:34px;text-align:center}
+.f02.cover .m-title{font-size:88px;color:var(--sr-navy)}
+.f02.cover .pill{display:inline-flex;font-size:30px;font-weight:600;padding:14px 40px;border-radius:999px;background:var(--sr-navy);color:var(--sr-cream)}
+
+/* C02 — foto e papel claro */
+.c02 .m-title{color:var(--sr-navy)}
+.c02 .t1{font-family:var(--font-display);font-size:84px;line-height:1.16;color:var(--sr-navy)}
+.c02 .p1{font-size:38px;line-height:1.5;font-weight:500;color:var(--sr-navy)}
+.c02 .p1 b{font-weight:800}
+.c02 .p1 u{text-underline-offset:6px;text-decoration-thickness:2px}
+.c02 .list{list-style:none;display:flex;flex-direction:column;gap:12px;font-size:38px;line-height:1.35;font-weight:500;color:var(--sr-navy)}
+.c02 .cov{position:absolute;z-index:2;left:200px;top:400px;width:680px;height:700px;padding:46px 44px;display:flex;flex-direction:column}
+.c02 .cov .row{display:flex;justify-content:space-between;font-size:28px;font-weight:600;letter-spacing:.04em;color:var(--sr-taupe)}
+.c02 .cov .m-title{font-size:68px;margin:auto 0;text-align:center;line-height:1.2}
+.c02 .cov-cta{position:absolute;z-index:2;left:0;right:0;top:1180px;text-align:center}
+
+/* C03 — mito x verdade */
+.c03 .hh{position:relative;z-index:2;text-align:center;padding-top:62px;font-size:25px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:var(--sr-cream);opacity:.85}
+.c03 .col{position:relative;z-index:1;flex:1;display:flex;flex-direction:column;padding:130px 90px 0 150px;gap:0}
+.c03 .tag{display:inline-flex;width:fit-content;font-size:26px;font-weight:600;letter-spacing:.32em;text-transform:uppercase;padding:22px 58px 22px 64px;border-radius:999px;border:2px solid rgba(231,229,227,.85);color:var(--sr-cream);margin-bottom:46px}
+.c03 .tag.on{background:var(--sr-cream);border-color:var(--sr-cream);color:var(--sr-navy)}
+.c03 .q{font-family:var(--font-display);font-size:66px;line-height:1.2;letter-spacing:-.01em;color:var(--sr-cream);margin-bottom:84px;max-width:780px}
+.c03 .a{font-size:37px;line-height:1.55;font-weight:500;color:var(--sr-cream);max-width:760px}
+.c03 .a b{font-weight:800;text-decoration:underline;text-underline-offset:7px;text-decoration-thickness:2px}
+.c03 .scrim{position:absolute;inset:0;z-index:1;background:linear-gradient(180deg,rgba(4,21,66,.72) 0%,rgba(4,21,66,.78) 55%,rgba(3,15,48,.92) 100%)}
+.c03 .search{position:absolute;z-index:2;left:130px;right:130px;top:600px;padding:34px 44px;border-radius:999px;font-size:34px;font-weight:500;color:var(--sr-navy);background:var(--sr-cream);box-shadow:var(--shadow-card)}
+.c03 .close-t{position:relative;z-index:2;font-family:var(--font-display);font-size:70px;line-height:1.22;text-align:center;color:var(--sr-cream);padding:0 90px}
+.c03 .btn-o{display:inline-flex;flex-direction:column;align-items:center;gap:4px;font-size:27px;font-weight:600;letter-spacing:.08em;padding:22px 52px;border-radius:50px;border:2px solid rgba(231,229,227,.8);color:var(--sr-cream)}

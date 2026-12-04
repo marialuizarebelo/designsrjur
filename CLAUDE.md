@@ -178,7 +178,18 @@ Modelos que **já existem** no design system (`templates/` do design system) e s
 | M05 | Capa de reels / pergunta | 9:16 | navy | design system: capa com zonas seguras |
 | C01 | Carrossel padrão | 4:5 | navy/cream/vinho | design system: carrossel (capa, dado, miolo cream, miolo navy, fecho vinho) |
 
-Modelos **a criar** a partir das referências que a equipe vai mandar: preencher aqui (id, nome, formato, fundo, como alterna).
+Modelos **propostos** a partir das referências da equipe (aguardando aprovação das sócias; arquivos em `templates/`, estilos em `templates/modelos.css`):
+
+| Id | Nome | Formato | Fundo | Como alterna / observação |
+|---|---|---|---|---|
+| M06 | Tese em texto (estilo thread) | 4:5 | navy | monograma + nome + handle, texto grande. Aceita fundo vinho ou cream. Sem os ícones de coração/avião da referência |
+| F01 | Foto cheia com título | 4:5 | navy (foto + véu) | título em sentença na base da foto, véu navy de baixo para cima |
+| F02 | Foto com frase curta | 4:5 | cream ou navy | foto colada embaixo que se dissolve no fundo; variante clara (texto navy) e escura (texto cream) |
+| C02 | Carrossel foto e papel claro | 4:5 | cream + foto, faixa navy | capa e fecho em card de vidro azul sobre foto; miolo alterna foto/texto. Conta como "respiro" cream no ritmo |
+| C03 | Carrossel mito x verdade | 4:5 | navy/vinho alternados | capa e fecho com foto sob véu; um mito e uma verdade por lâmina |
+
+Decisões de adaptação (as referências quebram regras do sistema): frases em sentença, nunca em caixa alta; sem ícones (coração, avião, lupa, estrela); texto de foto sempre sobre véu, fundo claro ou card de vidro; fonte de título **provisória** = opção E (Libre Baskerville), opção H (DM Serif Display) com a classe `font-h`. Italiana descartada pelas sócias.
+Fotos de pessoas ficam fora do git (repositório público): `.gitignore` cobre `referencias/` e `assets/fotos/`.
 Ids reservados: `M06+` posts · `C02+` carrosséis · `S01+` sequências de stories · `F01+` modelos com foto real **[NOVO]**.
 
 ---

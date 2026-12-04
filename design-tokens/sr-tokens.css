@@ -1,5 +1,5 @@
 /* Scartezzini & Rebelo — tokens (copiados do design system "S R Advocacia") */
-@import url('https://fonts.googleapis.com/css2?family=Italiana&family=Sanchez&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Italiana&family=Sanchez&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Libre+Baskerville&family=DM+Serif+Display&display=swap');
 :root{
   /* cores */
   --sr-navy:#041542; --sr-navy-2:#1E2E4C; --sr-navy-deep:#030F30;
@@ -14,7 +14,8 @@
   --gradient-wine:linear-gradient(165deg, var(--sr-wine) 0%, #2B0A1A 100%);
   --link:var(--sr-taupe); --link-hover:var(--sr-cream);
   /* tipografia */
-  --font-display:'Italiana', serif; --font-body:'Plus Jakarta Sans', sans-serif; --font-accent:'Sanchez', serif;
+  /* fonte de título PROVISÓRIA: opção E (Libre Baskerville); opção H (DM Serif Display) via classe .font-h no .sr-slide. Italiana descartada. */
+  --font-display-e:'Libre Baskerville', serif; --font-display-h:'DM Serif Display', serif; --font-display:var(--font-display-e); --font-body:'Plus Jakarta Sans', sans-serif; --font-accent:'Sanchez', serif;
   --text-hero:52px; --text-h1:44px; --text-h2:30px; --text-subtitle:22px; --text-body:15px; --text-small:13px; --text-label:12px;
   --tracking-label:0.1em; --tracking-wide:0.18em; --tracking-tight:-0.02em;
   --leading-tight:1.05; --leading-editorial:1.35; --leading-body:1.6;

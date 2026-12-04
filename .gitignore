@@ -1,0 +1,10 @@
+# Fotos de pessoas e referências ficam fora do git (repositório público).
+referencias/*
+!referencias/README.md
+assets/fotos/*/*
+!assets/fotos/README.md
+saida/*
+!saida/README.md
+!saida/_teste/
+saida/_teste/foto-*
+saida/_teste/fonte-*

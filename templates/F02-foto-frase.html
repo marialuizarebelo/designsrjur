@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8"><title>F02 · Foto com frase curta</title>
+<link rel="stylesheet" href="modelos.css">
+<style>
+/* EDITAR: fotos. Troque o arquivo de cada --foto-N. Sem arquivo, aparece um fundo azul neutro. */
+:root{--foto-1:url('../assets/fotos/_ref/mesa-azul.jpg');--foto-2:url('../assets/fotos/_ref/notebook-preto.jpg');--foto-3:url('../assets/fotos/_ref/madeira-cha.jpg');}
+</style></head><body>
+<!-- F02 Foto com frase curta (4:5, serve de série "Se depender de mim…"). Capa + variante clara (fundo cream) + variante escura (fundo navy). A foto fica embaixo e se dissolve no fundo, então o texto não cobre o rosto. Fotos de parede clara funcionam melhor na variante clara. -->
+<section class="sr-slide sr-4x5 f02 cover sr-bg-cream">
+<div class="photo fade-top" style="--f:var(--foto-1);height:1000px"></div>
+<div class="box">
+  <!-- EDITAR: título da capa e o selo -->
+  <div class="m-title">Se depender de mim, vai ser sempre…</div>
+  <span class="pill">versão advogada</span>
+</div></section><section class="sr-slide sr-4x5 f02 light sr-bg-cream">
+<div class="photo fade-top" style="--f:var(--foto-2);height:1000px"></div>
+<!-- EDITAR: frase curta (até ~25 palavras). Variante clara: foto de parede branca, texto navy, sem véu. -->
+<div class="txt">Se depender de mim…<small>Vamos conversar sobre como evitar um problema jurídico antes mesmo que ele aconteça.</small></div>
+</section><section class="sr-slide sr-4x5 f02 dark">
+<div class="photo fade-top" style="--f:var(--foto-3);height:1000px"></div>
+<!-- EDITAR: frase curta. Variante escura: foto quente/escura que se dissolve no navy, texto cream. -->
+<div class="txt">Se depender de mim…<small>A advocacia nunca vai perder o lado humano que me fez escolher essa profissão.</small></div>
+</section>
+</body></html>
