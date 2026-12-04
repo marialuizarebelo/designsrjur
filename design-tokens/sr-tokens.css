@@ -1,0 +1,29 @@
+/* Scartezzini & Rebelo — tokens (copiados do design system "S R Advocacia") */
+@import url('https://fonts.googleapis.com/css2?family=Italiana&family=Sanchez&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap');
+:root{
+  /* cores */
+  --sr-navy:#041542; --sr-navy-2:#1E2E4C; --sr-navy-deep:#030F30;
+  --sr-taupe:#C7C0B9; --sr-cream:#E7E5E3; --sr-wine:#4D102E;
+  --sr-wine-hover:color-mix(in oklch, var(--sr-wine) 78%, white 22%);
+  --surface-bg:var(--sr-navy); --surface-elevated:var(--sr-navy-2); --surface-cream:var(--sr-cream);
+  --surface-glass:rgba(231,229,227,0.05);
+  --border-on-navy:rgba(231,229,227,0.12); --border-on-navy-strong:rgba(231,229,227,0.3);
+  --text-on-navy:var(--sr-cream); --text-on-navy-secondary:var(--sr-taupe); --text-on-cream:var(--sr-navy);
+  --accent:var(--sr-wine); --accent-hover:var(--sr-wine-hover); --accent-on-cream:var(--sr-wine);
+  --gradient-navy:linear-gradient(160deg, var(--sr-navy-deep) 0%, var(--sr-navy) 55%, var(--sr-navy-2) 100%);
+  --gradient-wine:linear-gradient(165deg, var(--sr-wine) 0%, #2B0A1A 100%);
+  --link:var(--sr-taupe); --link-hover:var(--sr-cream);
+  /* tipografia */
+  --font-display:'Italiana', serif; --font-body:'Plus Jakarta Sans', sans-serif; --font-accent:'Sanchez', serif;
+  --text-hero:52px; --text-h1:44px; --text-h2:30px; --text-subtitle:22px; --text-body:15px; --text-small:13px; --text-label:12px;
+  --tracking-label:0.1em; --tracking-wide:0.18em; --tracking-tight:-0.02em;
+  --leading-tight:1.05; --leading-editorial:1.35; --leading-body:1.6;
+  /* forma e sombra */
+  --radius-tile:14px; --radius-card:18px; --radius-card-lg:22px; --radius-pill:999px;
+  --shadow-card:0 20px 50px -25px rgba(0,0,0,0.7);
+  --shadow-card-deep:0 24px 50px -26px rgba(0,0,0,0.65);
+  --shadow-wine-glow:0 16px 30px -14px rgba(77,16,46,0.55);
+  /* espaços */
+  --space-1:4px; --space-2:8px; --space-3:12px; --space-4:16px; --space-5:20px; --space-6:24px; --space-7:28px; --space-8:32px;
+  --space-10:40px; --space-12:48px; --space-16:64px; --space-18:72px;
+}

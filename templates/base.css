@@ -1,0 +1,69 @@
+/* Base das peças do S R Advocacia. Valores já na escala de 1080px (design system x 2,25). */
+@import url('../design-tokens/sr-tokens.css');
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:#000;font-family:var(--font-body);-webkit-font-smoothing:antialiased}
+
+/* artboards */
+.sr-slide{position:relative;overflow:hidden;width:1080px;display:flex;flex-direction:column;background:var(--gradient-navy);color:var(--sr-cream);font-family:var(--font-body)}
+.sr-4x5{height:1350px}.sr-1x1{height:1080px}.sr-9x16{height:1920px}
+.sr-bg-wine{background:var(--gradient-wine)}
+.sr-bg-cream{background:var(--surface-cream);color:var(--sr-navy)}
+.sr-glow{position:absolute;border-radius:50%;filter:blur(70px);pointer-events:none;z-index:0}
+.sr-glow.taupe{background:radial-gradient(circle,rgba(199,192,185,.22),transparent 68%)}
+.sr-glow.wine{background:radial-gradient(circle,rgba(77,16,46,.55),transparent 68%)}
+.sr-main{position:relative;z-index:1;flex:1;display:flex;flex-direction:column;justify-content:center;gap:40px;padding:0 90px}
+
+/* monograma (tile do logo, raio 22%) */
+.sr-mono{display:block;width:88px;height:88px;border-radius:22%;object-fit:cover;flex:none}
+
+/* carrossel: cabeçalho e rodapé fixos */
+.sr-head{position:relative;z-index:1;display:flex;align-items:center;justify-content:space-between;padding:56px 72px 0}
+.sr-count{font-size:22px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:var(--sr-taupe);opacity:.6}
+.sr-bg-cream .sr-count{color:var(--sr-wine);opacity:.7}
+.sr-foot{position:relative;z-index:1;padding:0 0 56px}
+.sr-dots{display:flex;justify-content:center;gap:14px}
+.sr-dots i{display:block;width:11px;height:7px;border-radius:999px;background:rgba(231,229,227,.3)}
+.sr-dots i.on{width:36px;background:var(--sr-cream)}
+.sr-bg-cream .sr-dots i{background:rgba(4,21,66,.2)}
+.sr-bg-cream .sr-dots i.on{background:var(--sr-navy)}
+
+/* tipografia */
+.sr-hero{font-family:var(--font-display);font-weight:400;font-size:117px;line-height:1.05;letter-spacing:-.02em;color:var(--sr-cream)}
+.sr-h1{font-family:var(--font-display);font-weight:400;font-size:99px;line-height:1.1;letter-spacing:-.02em;color:var(--sr-cream)}
+.sr-title{font-family:var(--font-display);font-weight:400;font-size:84px;line-height:1.15;color:var(--sr-cream)}
+.sr-quote-t{font-family:var(--font-display);font-weight:400;font-size:68px;line-height:1.3;color:var(--sr-cream)}
+.sr-h2{font-weight:800;font-size:68px;line-height:1.15;color:var(--sr-cream)}
+.sr-sub{font-family:var(--font-accent);font-size:50px;line-height:1.25;color:var(--sr-cream)}
+.sr-body{font-size:34px;line-height:1.55;font-weight:500;color:var(--sr-taupe)}
+.sr-body b{color:var(--sr-cream);font-weight:700}
+.sr-label{font-size:27px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--sr-taupe)}
+.sr-handle{font-size:26px;font-weight:600;letter-spacing:.04em;color:var(--sr-taupe);opacity:.8}
+.sr-bg-cream .sr-hero,.sr-bg-cream .sr-h1,.sr-bg-cream .sr-title,.sr-bg-cream .sr-quote-t,.sr-bg-cream .sr-h2,.sr-bg-cream .sr-sub{color:var(--sr-navy)}
+.sr-bg-cream .sr-body{color:var(--sr-navy)}
+.sr-bg-cream .sr-label{color:var(--sr-wine)}
+
+/* selo de categoria */
+.sr-badge{display:inline-flex;width:fit-content;font-size:22px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;padding:9px 22px;border-radius:999px;background:var(--sr-wine);color:var(--sr-cream)}
+.sr-badge.taupe{background:rgba(231,229,227,.12);color:var(--sr-taupe)}
+.sr-badge.on-cream{background:rgba(4,21,66,.08);color:var(--sr-navy)}
+
+/* botão / CTA */
+.sr-btn{display:inline-flex;width:fit-content;align-items:center;gap:14px;font-size:27px;font-weight:700;letter-spacing:.04em;padding:18px 36px;border-radius:999px;background:rgba(231,229,227,.12);color:var(--sr-taupe)}
+.sr-btn.primary{background:var(--sr-wine);color:var(--sr-cream)}
+.sr-btn.on-cream{background:var(--sr-navy);color:var(--sr-cream)}
+
+/* citação (filete vinho) */
+.sr-quote{border-left:5px solid var(--sr-wine);padding-left:63px}
+
+/* vidro e card de pilar */
+.sr-glass{background:var(--surface-glass);-webkit-backdrop-filter:blur(20px);backdrop-filter:blur(20px);border:2px solid var(--border-on-navy);border-radius:40px;box-shadow:var(--shadow-card)}
+.sr-pillar{padding:36px;display:flex;flex-direction:column;gap:20px}
+.sr-pillar .sr-label{font-size:24px;letter-spacing:.08em}
+.sr-pillar p{font-size:30px;line-height:1.5;color:var(--sr-cream);opacity:.85}
+.sr-grid3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:27px}
+
+/* [NOVO · validar] foto com véu navy (tratamentos F-A/F-B/F-C) */
+.sr-photo{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:0}
+.sr-veil{position:absolute;inset:0;z-index:0;background:linear-gradient(180deg,rgba(4,21,66,.55) 0%,rgba(4,21,66,.78) 55%,rgba(3,15,48,.92) 100%)}
+.sr-photo-frame{border-radius:var(--radius-card-lg);border-radius:50px;overflow:hidden;border:2px solid var(--border-on-navy)}
+.sr-photo-frame img{display:block;width:100%;height:100%;object-fit:cover}
