@@ -77,3 +77,7 @@
 .m06.sr-bg-cream .who .nm,.m06.sr-bg-cream .txt{color:var(--sr-navy)}
 .m06.sr-bg-cream .who .hd,.m06.sr-bg-cream .txt .n{color:var(--sr-wine);opacity:.8}
 .m06.sr-bg-cream .m-head .r{color:var(--sr-wine);opacity:.7}
+
+/* pontinhos do rodapé sobre foto clara (ex.: fecho do C02) */
+.sr-slide.on-photo .sr-dots i{background:rgba(4,21,66,.3)}
+.sr-slide.on-photo .sr-dots i.on{background:var(--sr-navy)}
