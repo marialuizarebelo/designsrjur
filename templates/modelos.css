@@ -82,28 +82,27 @@
 .sr-slide.on-photo .sr-dots i{background:rgba(4,21,66,.3)}
 .sr-slide.on-photo .sr-dots i.on{background:var(--sr-navy)}
 
-/* C04 — carrossel editorial (título misto: palavra em sans + palavra em itálico da fonte de título) */
-.c04 .sr-head{z-index:4}
-.c04 .t-mix{font-family:var(--font-display);line-height:.98;color:var(--sr-cream)}
-.c04 .t-mix .s{display:block;font-family:'Plus Jakarta Sans',sans-serif;font-weight:500;letter-spacing:-.045em;font-size:168px;line-height:1}
-.c04 .t-mix .i{display:block;font-style:italic;font-weight:400;letter-spacing:-.02em;font-size:168px;line-height:1;margin-top:-6px}
-.c04 .veil{position:absolute;inset:0;z-index:1;background:linear-gradient(180deg,rgba(3,15,48,.42) 0%,rgba(3,15,48,.18) 22%,rgba(3,15,48,.55) 52%,rgba(3,15,48,.94) 100%)}
-.c04 .cover-box{position:absolute;z-index:2;left:80px;right:80px;top:700px;display:flex;flex-direction:column;align-items:center;text-align:center;gap:36px}
-.c04 .cover-sub{font-size:40px;line-height:1.35;font-weight:500;color:var(--sr-cream);opacity:.92;max-width:680px}
-.c04 .t-it{font-family:var(--font-display);font-style:italic;font-weight:400;font-size:150px;line-height:1;letter-spacing:-.02em;color:var(--sr-navy)}
-.c04 .frame{border-radius:44px;border:2px solid rgba(4,21,66,.12);overflow:hidden;box-shadow:var(--shadow-card)}
-.c04 .lead{font-weight:800;font-size:56px;line-height:1.15;letter-spacing:-.02em;color:var(--sr-navy)}
-.c04 .body{font-size:36px;line-height:1.55;font-weight:400;color:var(--sr-navy);opacity:.78}
+/* C04 — carrossel editorial (título misto). Medidas tiradas da referência da equipe (1080x1350). Sem cabeçalho: só o fecho leva o monograma. */
+.c04 .t-mix{color:var(--sr-cream);text-align:center}
+.c04 .t-mix .s{display:block;font-family:'Plus Jakarta Sans',sans-serif;font-weight:400;letter-spacing:-.05em;font-size:176px;line-height:.95}
+.c04 .t-mix .i{display:block;font-family:var(--font-display);font-style:italic;font-weight:400;letter-spacing:-.03em;font-size:172px;line-height:.9;margin-top:-26px}
+.c04 .veil{position:absolute;inset:0;z-index:1;background:linear-gradient(180deg,rgba(3,15,48,.22) 0%,rgba(3,15,48,.14) 26%,rgba(3,15,48,.5) 52%,rgba(3,15,48,.9) 100%)}
+.c04 .cover-box{position:absolute;z-index:2;left:60px;right:60px;top:700px;display:flex;flex-direction:column;align-items:center;text-align:center;gap:30px}
+.c04 .cover-sub{font-size:38px;line-height:1.12;font-weight:500;letter-spacing:-.025em;word-spacing:.06em;color:var(--sr-cream);max-width:640px}
+.c04 .t-it{font-family:var(--font-display);font-style:italic;font-weight:400;font-size:170px;line-height:1;letter-spacing:-.03em;color:var(--sr-navy)}
+.c04 .frame{border-radius:42px;overflow:hidden}
+.c04 .lead{font-weight:700;font-size:50px;line-height:1.2;letter-spacing:-.025em;word-spacing:.06em;color:var(--sr-navy)}
+.c04 .body{font-size:34px;line-height:1.4;font-weight:400;letter-spacing:-.015em;word-spacing:.05em;color:var(--sr-navy);opacity:.72}
 .c04 .on-dark .lead,.c04.sr-bg-wine .lead{color:var(--sr-cream)}
-.c04 .on-dark .body,.c04.sr-bg-wine .body{color:var(--sr-cream);opacity:.85}
+.c04 .on-dark .body,.c04.sr-bg-wine .body{color:var(--sr-cream);opacity:.8}
 .c04 .on-dark .t-it{color:var(--sr-cream)}
-/* assinatura de rodapé: texto + filete. .sig = texto à esquerda, .sig.r = texto à direita */
-.c04 .sig{position:absolute;z-index:3;left:0;right:0;bottom:56px;display:flex;align-items:center;gap:22px;font-size:34px;font-weight:500;letter-spacing:-.02em;color:var(--sr-cream)}
-.c04 .sig::before,.c04 .sig::after{content:"";display:block}
-.c04 .sig .ln{flex:1;height:2px;background:currentColor;opacity:.85}
-.c04 .sig .tx{padding:0 0}
-.c04 .sig.l{padding-left:72px}
-.c04 .sig.l::before{content:none}
-.c04 .sig.r{padding-right:72px}
-.c04 .sig .bar{width:2px;height:34px;background:currentColor;opacity:.85}
+/* filete de rodapé: igual em todas as lâminas. .sig.l = texto, barra e filete até a borda direita (capa). .sig.r = filete desde a borda esquerda, barra e texto (miolos e fecho). O filete encosta na barra. */
+.c04 .sig{position:absolute;z-index:3;left:0;right:0;bottom:52px;height:34px;display:flex;align-items:center;font-size:36px;font-weight:500;letter-spacing:-.025em;word-spacing:.06em;line-height:1;color:var(--sr-cream)}
+.c04 .sig .ln{flex:1;height:2px;background:currentColor}
+.c04 .sig .bar{width:2px;height:34px;background:currentColor;flex:none}
+.c04 .sig .tx{white-space:nowrap}
+.c04 .sig.l{padding-left:68px}
+.c04 .sig.l .tx{margin-right:26px}
+.c04 .sig.r{padding-right:65px}
+.c04 .sig.r .tx{margin-left:26px}
 .c04.sr-bg-cream .sig{color:var(--sr-navy)}

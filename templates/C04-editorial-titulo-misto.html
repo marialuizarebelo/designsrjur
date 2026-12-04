@@ -3,16 +3,15 @@
 <link rel="stylesheet" href="modelos.css">
 <style>
 /* EDITAR: fotos. Troque o arquivo de cada --foto-N. Sem arquivo, aparece um fundo azul neutro. */
-:root{--foto-1:url('../assets/fotos/equipe/sofa-xicara-lado.jpg');--foto-2:url('../assets/fotos/equipe/sofa-tablet-cha.jpg');}
+:root{--foto-1:url('../assets/fotos/equipe/apoiada-sorriso.jpg');--foto-2:url('../assets/fotos/equipe/sofa-tablet-cha.jpg');}
 </style></head><body>
-<!-- C04 Carrossel editorial · 4:5 · capa com foto + véu navy; miolo cream com foto em moldura; miolo navy só texto; fecho vinho.
-     Assinatura: palavra 1 em sans, palavra 2 em itálico da fonte de título; filete + "Segue o fio / Segue o perfil" no rodapé.
-     Textos abaixo são só de exemplo. Cabeçalho (monograma + contador) é o padrão de carrossel. -->
+<!-- C04 Carrossel editorial · 4:5 · sem cabeçalho (como a referência). Capa com foto + véu navy; miolo cream com foto em moldura; miolo navy só texto; fecho vinho com o monograma.
+     Assinatura: palavra 1 em sans, palavra 2 em itálico da fonte de título. Filete de rodapé igual em todas as lâminas (capa: "Segue o fio"; demais: "Segue o perfil").
+     Textos abaixo são só de exemplo. -->
 
 <!-- 1 · CAPA -->
 <section class="sr-slide sr-4x5 c04 on-photo">
-<div class="fill ph" style="--f:var(--foto-1);background-position:center 30%"></div><div class="veil"></div>
-<div class="sr-head"><img class="sr-mono" src="../assets/logos/sr-logo-taupe.png" alt="SR"><span class="sr-count" style="color:var(--sr-cream);opacity:.85">01 / 04</span></div>
+<div class="fill ph" style="--f:var(--foto-1);background-position:center top"></div><div class="veil"></div>
 <div class="cover-box">
   <div class="t-mix"><span class="s">Direito</span><span class="i">familiar</span></div>
   <div class="cover-sub">O que acontece dentro de casa também chega ao Direito.</div>
@@ -22,28 +21,26 @@
 
 <!-- 2 · MIOLO CREAM com foto em moldura -->
 <section class="sr-slide sr-4x5 c04 sr-bg-cream">
-<div class="sr-head"><img class="sr-mono" src="../assets/logos/sr-logo-navy.png" alt="SR"><span class="sr-count">02 / 04</span></div>
-<div class="abs" style="left:108px;right:108px;top:190px"><div class="t-it">A família</div></div>
-<div class="abs frame ph" style="--f:var(--foto-2);left:108px;right:108px;top:460px;height:440px;background-position:center 40%"></div>
-<div class="abs" style="left:108px;right:108px;top:950px"><div class="lead">Frase de destaque em uma ou duas linhas.</div>
-<p class="body" style="margin-top:26px">Texto de apoio com duas ou três frases curtas, em tom sereno e direto, explicando a ideia da lâmina.</p></div>
+<div class="abs" style="left:108px;right:108px;top:78px"><div class="t-it">A família</div></div>
+<div class="abs frame ph" style="--f:var(--foto-2);left:108px;right:108px;top:293px;height:443px;background-position:center 40%"></div>
+<div class="abs" style="left:108px;right:108px;top:772px"><div class="lead">Frase de destaque em uma ou duas linhas.</div>
+<p class="body" style="margin-top:30px">Texto de apoio com duas ou três frases curtas, em tom sereno e direto, explicando a ideia da lâmina.</p></div>
 <div class="sig r"><span class="ln"></span><span class="bar"></span><span class="tx">Segue o perfil</span></div>
 </section>
 
 <!-- 3 · MIOLO NAVY só texto -->
 <section class="sr-slide sr-4x5 c04">
 <div class="sr-glow taupe" style="width:800px;height:800px;right:-340px;top:-300px"></div>
-<div class="sr-head"><img class="sr-mono" src="../assets/logos/sr-logo-taupe.png" alt="SR"><span class="sr-count">03 / 04</span></div>
-<div class="abs on-dark" style="left:108px;right:108px;top:300px"><div class="t-it">Um ponto</div>
-<div class="lead" style="margin-top:80px">Frase de destaque em uma ou duas linhas.</div>
+<div class="abs on-dark" style="left:108px;right:108px;top:78px"><div class="t-it">Um ponto</div>
+<div class="lead" style="margin-top:150px">Frase de destaque em uma ou duas linhas.</div>
 <p class="body" style="margin-top:30px">Texto de apoio com duas ou três frases curtas, em tom sereno e direto.</p></div>
 <div class="sig r"><span class="ln"></span><span class="bar"></span><span class="tx">Segue o perfil</span></div>
 </section>
 
 <!-- 4 · FECHO vinho -->
 <section class="sr-slide sr-4x5 c04 sr-bg-wine">
-<div class="sr-head"><img class="sr-mono" src="../assets/logos/sr-logo-taupe.png" alt="SR"><span class="sr-count">04 / 04</span></div>
-<div class="abs" style="left:108px;right:108px;top:430px;display:flex;flex-direction:column;gap:56px;align-items:flex-start"><div class="t-it" style="color:var(--sr-cream);font-size:130px;line-height:1.05">Cada família é única.</div><span class="sr-btn" style="background:rgba(231,229,227,.2);color:var(--sr-cream)">Fale com a gente →</span></div>
-<div class="sig l"><span class="tx">@scartezzinirebelo</span><span class="bar"></span><span class="ln"></span></div>
+<img class="sr-mono" src="../assets/logos/sr-logo-taupe.png" alt="SR" style="position:absolute;left:108px;top:78px">
+<div class="abs" style="left:108px;right:108px;top:430px;display:flex;flex-direction:column;gap:56px;align-items:flex-start"><div class="t-it" style="color:var(--sr-cream);font-size:150px;line-height:1.02">Cada família é única.</div><span class="sr-btn" style="background:rgba(231,229,227,.2);color:var(--sr-cream)">Fale com a gente →</span></div>
+<div class="sig r"><span class="ln"></span><span class="bar"></span><span class="tx">Segue o perfil</span></div>
 </section>
 </body></html>
