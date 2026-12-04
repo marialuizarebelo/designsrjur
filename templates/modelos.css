@@ -72,3 +72,8 @@
 .c03 .search{position:absolute;z-index:2;left:130px;right:130px;top:600px;padding:34px 44px;border-radius:999px;font-size:34px;font-weight:500;color:var(--sr-navy);background:var(--sr-cream);box-shadow:var(--shadow-card)}
 .c03 .close-t{position:relative;z-index:2;font-family:var(--font-display);font-size:70px;line-height:1.22;text-align:center;color:var(--sr-cream);padding:0 90px}
 .c03 .btn-o{display:inline-flex;flex-direction:column;align-items:center;gap:4px;font-size:27px;font-weight:600;letter-spacing:.08em;padding:22px 52px;border-radius:50px;border:2px solid rgba(231,229,227,.8);color:var(--sr-cream)}
+
+/* M06 sobre cream */
+.m06.sr-bg-cream .who .nm,.m06.sr-bg-cream .txt{color:var(--sr-navy)}
+.m06.sr-bg-cream .who .hd,.m06.sr-bg-cream .txt .n{color:var(--sr-wine);opacity:.8}
+.m06.sr-bg-cream .m-head .r{color:var(--sr-wine);opacity:.7}
