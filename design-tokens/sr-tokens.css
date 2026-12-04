@@ -1,5 +1,5 @@
 /* Scartezzini & Rebelo — tokens (copiados do design system "S R Advocacia") */
-@import url('https://fonts.googleapis.com/css2?family=Italiana&family=Sanchez&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Libre+Baskerville&family=DM+Serif+Display&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Italiana&family=Sanchez&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Libre+Baskerville:ital@0;1&family=DM+Serif+Display:ital@0;1&display=swap');
 :root{
   /* cores */
   --sr-navy:#041542; --sr-navy-2:#1E2E4C; --sr-navy-deep:#030F30;
